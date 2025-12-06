@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Lumiere - カフェ ルミエール</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Cafe Lumiere</h1>
+                    <p class="logo-sub">カフェ ルミエール</p>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#concept">Concept</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#info">Info</a></li>
+                    </ul>
+                </nav>
+                <button class="hamburger" id="hamburger" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- メインビジュアル -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-title">Welcome to Cafe Lumiere</h2>
+            <p class="hero-subtitle">隠れ家で過ごす、心安らぐひととき</p>
+            <a href="#menu" class="btn">Menu</a>
+        </div>
+    </section>
+
+    <!-- コンセプト -->
+    <section class="concept" id="concept">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Concept</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="concept-content">
+                <div class="concept-text">
+                    <h3>心安らぐ、あなただけの時間を</h3>
+                    <p>
+                        Cafe Lumiereは、都会の喧騒から離れた隠れ家のような空間です。<br>
+                        こだわりの自家焙煎コーヒーと、季節の素材を活かした手作りスイーツで、<br>
+                        特別なひとときをお過ごしください。
+                    </p>
+                    <p>
+                        温かみのある木の温もりと、やわらかな光に包まれた店内で、<br>
+                        読書をしたり、友人との会話を楽しんだり、<br>
+                        思い思いの時間をお過ごしいただけます。
+                    </p>
+                </div>
+                <div class="concept-image">
+                    <img src="images/concept.jpeg" alt="Cafe Lumiere Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- メニュー -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Menu</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-title">Coffee & Tea</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="images/blend.jpeg" alt="ブレンドコーヒー" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>ブレンドコーヒー</h4>
+                                <span class="price">¥550</span>
+                            </div>
+                            <p>当店自慢の自家焙煎ブレンド</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/latte.jpeg" alt="カフェラテ" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>カフェラテ</h4>
+                                <span class="price">¥650</span>
+                            </div>
+                            <p>エスプレッソとミルクの絶妙なバランス</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/cappuccino.jpeg" alt="カプチーノ" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>カプチーノ</h4>
+                                <span class="price">¥650</span>
+                            </div>
+                            <p>ふんわりとしたフォームミルクが特徴</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/tea.jpeg" alt="季節の紅茶" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>季節の紅茶</h4>
+                                <span class="price">¥600</span>
+                            </div>
+                            <p>厳選された茶葉を使用</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h3 class="menu-category-title">Sweets & Food</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="images/cake.jpeg" alt="本日のケーキ" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>本日のケーキ</h4>
+                                <span class="price">¥680</span>
+                            </div>
+                            <p>日替わりの手作りケーキ</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/toast.jpeg" alt="フレンチトースト" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>フレンチトースト</h4>
+                                <span class="price">¥850</span>
+                            </div>
+                            <p>ふわふわの食感と優しい甘さ</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/sand.jpeg" alt="クロックムッシュ" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>クロックムッシュ</h4>
+                                <span class="price">¥900</span>
+                            </div>
+                            <p>ハムとチーズのホットサンド</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="images/tart.jpeg" alt="季節のタルト" class="menu-item-image">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>季節のタルト</h4>
+                                <span class="price">¥750</span>
+                            </div>
+                            <p>旬のフルーツを使用したタルト</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 店舗情報 -->
+    <section class="info" id="info">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Information</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="info-content">
+                <div class="info-details">
+                    <div class="info-item">
+                        <h4>営業時間</h4>
+                        <p>平日：10:00 - 20:00</p>
+                        <p>土日祝：9:00 - 21:00</p>
+                        <p class="info-note">定休日：毎週火曜日</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>所在地</h4>
+                        <p>〒150-0001</p>
+                        <p>東京都渋谷区神宮前 3-12-8</p>
+                        <p class="info-note">表参道駅より徒歩5分</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>お問い合わせ</h4>
+                        <p>TEL: 03-1234-5678</p>
+                        <p>Email: info@cafe-lumiere.jp</p>
+                    </div>
+                </div>
+                <div class="info-map">
+                    <div class="placeholder-image">
+                        <span>Map</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Cafe Lumiere</h3>
+                    <p>カフェ ルミエール</p>
+                </div>
+                <div class="footer-info">
+                    <p>〒150-0001 東京都渋谷区神宮前 3-12-8</p>
+                    <p>TEL: 03-1234-5678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cafe Lumiere. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
